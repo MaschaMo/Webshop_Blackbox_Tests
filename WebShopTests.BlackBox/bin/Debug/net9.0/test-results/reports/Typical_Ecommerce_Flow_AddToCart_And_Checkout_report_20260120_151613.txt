@@ -1,0 +1,8 @@
+Test: Typical_Ecommerce_Flow_AddToCart_And_Checkout
+Status: Failed
+URL: http://localhost:5253/webshop.html
+Error:
+Xunit.Sdk.TrueException: No add-to-cart buttons detected.
+   at Xunit.Assert.True(Nullable`1 condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 141
+   at Xunit.Assert.True(Boolean condition, String userMessage) in /_/src/xunit.assert/Asserts/BooleanAsserts.cs:line 123
+   at WebShopTests.BlackBox.GPT5NoMCP.Tests.ShoppingFlowTests.Typical_Ecommerce_Flow_AddToCart_And_Checkout() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT5_no_MCP\Tests\ShoppingFlowTests.cs:line 29
