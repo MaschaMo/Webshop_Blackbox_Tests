@@ -440,3 +440,4 @@ C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\obj\Debug\net9.0\re
 C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\obj\Debug\net9.0\WebShopTests.BlackBox.pdb
 C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\obj\Debug\net9.0\WebShopTests.BlackBox.genruntimeconfig.cache
 C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\obj\Debug\net9.0\ref\WebShopTests.BlackBox.dll
+C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\FluentAssertions.dll

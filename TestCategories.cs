@@ -18,5 +18,7 @@ namespace WebShopTests.BlackBox
         // Grok Modell
         public const string GrokCodeFast1 = "Grok_Code_Fast_1";
 
+        // Grok Modell
+        public const string Gemini25 = "Gemini_2.5";
     }
 }
