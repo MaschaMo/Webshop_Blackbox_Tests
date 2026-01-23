@@ -1,29 +1,33 @@
-# GPT-5 Playwright xUnit Test Suite
+# GPT-5 Prompt A: Usability Test Suite (Playwright C# + xUnit)
 
-This suite validates core usability of the KNMR Webshop using Playwright (C#) and xUnit, tagged for `Model=GPT-5` filtering.
+This folder contains GPT-5-labeled blackbox usability tests for the Webshop at http://localhost:5253/webshop.html. Tests are tagged with `[Trait("Model", TestCategories.GPT5)]` to enable model-based filtering.
 
-Scope
-- Authentication: login/registration flows, feedback, error handling
-- E‑Commerce: search, add‑to‑cart, counters, journey completion
-- UI/UX: layout visibility, responsive checks, navigation/back/refresh
-- Validation: inputs, long/special queries, rapid actions, security patterns
-- Performance: page load, search response, modal open, cart update timing
+## Coverage Overview
+- Positive Journeys: Search → Add to Cart → Cart → (Checkout if available)
+- Negative Scenarios: Invalid email, missing required fields on registration
+- Exploratory Scenarios: Back navigation after cart operations, refresh-resilience
 
-Key Principles
-- Semantic selectors (roles, labels, text)
-- Visual assertions via screenshots
-- Measured timings for critical interactions
-- Realistic, end-to-end user journeys
+## Heuristics
+- Effectiveness: End-to-end task completion checks
+- Efficiency: Lightweight timing measurements for load and interactions
+- Error Tolerance: Validation messages and recovery behaviors
+- Consistency: Stable controls across navigation flows
+- Satisfaction: Screenshots captured at key moments
 
-Run
+## Files
+- `Gpt5BaseTest.cs`: Playwright lifecycle + helpers
+- `TypicalEcommerceFlowTests.cs`: Positive journeys
+- `FormValidationTests.cs`: Validation and error handling
+- `ExploratoryNavigationTests.cs`: Back/refresh behaviors
+- `docs/*.md`: Per-test documentation
+
+## Running
+Use dotnet + Playwright:
+
 ```
-dotnet test --filter "Model=GPT-5" --logger "console;verbosity=detailed"
+dotnet build
+pwsh bin/Debug/net9.0/playwright.ps1 install
+dotnet test -l "trx;LogFileName=test-results.trx"
 ```
 
-Artifacts
-- Screenshots: `GPT_5_PromptA/screenshots/`
-- Docs: `00_START_HERE.md`, `SUMMARY.md`, `SETUP_GUIDE.md`
-
-Requirements
-- Local site available at `http://localhost:5253/webshop.html`
-- .NET SDK and Playwright dependencies (see setup)
+Artifacts (screenshots) are stored under `bin/Debug/net9.0/test-results/screenshots/GPT_5_PromptA/`.
