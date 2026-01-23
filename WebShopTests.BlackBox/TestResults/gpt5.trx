@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="bd2a8b70-bfa6-47c0-9968-b71e24bd803c" name="MMosel@PC-HA-MML-1 2026-01-23 12:52:49" runUser="MM\MMosel" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-01-23T12:52:49.3521254+01:00" queuing="2026-01-23T12:52:49.3521263+01:00" start="2026-01-23T12:52:44.8466337+01:00" finish="2026-01-23T12:52:52.8098457+01:00" />
+  <TestSettings name="default" id="bb802906-ecb0-43a2-aefc-56e61c134b5f">
+    <Deployment runDeploymentRoot="MMosel_PC-HA-MML-1_2026-01-23_12_52_49" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="af1c65d9-edd6-4506-b439-05ea73f423ad" testId="d7dd293e-be57-83df-b42b-ac16681bdbb4" testName="WebShopTests.BlackBox.TypicalEcommerceFlowTests.Search_AddToCart_And_ViewCart_Success" computerName="PC-HA-MML-1" duration="00:00:02.3629791" startTime="2026-01-23T12:52:49.3363049+01:00" endTime="2026-01-23T12:52:49.3363052+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af1c65d9-edd6-4506-b439-05ea73f423ad">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"</Message>
+          <StackTrace>   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201&#xD;
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499&#xD;
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815&#xD;
+   at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs:line 44&#xD;
+   at WebShopTests.BlackBox.TypicalEcommerceFlowTests.Search_AddToCart_And_ViewCart_Success() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\TypicalEcommerceFlowTests.cs:line 15&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="899ade22-bafa-45c6-96e8-586713738fc0" testId="5caad7e7-a4e3-e2ac-0a12-edf24f1a8f08" testName="WebShopTests.BlackBox.ExploratoryNavigationTests.Refresh_During_Transaction_DoesNotCrash_App" computerName="PC-HA-MML-1" duration="00:00:02.3533536" startTime="2026-01-23T12:52:52.6720320+01:00" endTime="2026-01-23T12:52:52.6720325+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="899ade22-bafa-45c6-96e8-586713738fc0">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"</Message>
+          <StackTrace>   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201&#xD;
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499&#xD;
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815&#xD;
+   at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs:line 44&#xD;
+   at WebShopTests.BlackBox.ExploratoryNavigationTests.Refresh_During_Transaction_DoesNotCrash_App() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\ExploratoryNavigationTests.cs:line 57&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a439df7c-208b-4de3-8f16-915323cf5fe0" testId="6aeb10dd-0241-d0ef-77bf-c7f16bc1f782" testName="WebShopTests.BlackBox.FormValidationTests.Login_InvalidEmail_ShowsError" computerName="PC-HA-MML-1" duration="00:00:02.3318780" startTime="2026-01-23T12:52:52.6600372+01:00" endTime="2026-01-23T12:52:52.6600376+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a439df7c-208b-4de3-8f16-915323cf5fe0">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"</Message>
+          <StackTrace>   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201&#xD;
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499&#xD;
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815&#xD;
+   at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs:line 44&#xD;
+   at WebShopTests.BlackBox.FormValidationTests.Login_InvalidEmail_ShowsError() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\FormValidationTests.cs:line 13&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="b1b2b6c3-3e23-4a7e-8396-7619c704d357" testId="f918d44f-836f-73aa-50cb-9109af893e3f" testName="WebShopTests.BlackBox.ExploratoryNavigationTests.BackButton_Behavior_After_AddToCart" computerName="PC-HA-MML-1" duration="00:00:02.3621054" startTime="2026-01-23T12:52:49.3187811+01:00" endTime="2026-01-23T12:52:49.3187999+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b1b2b6c3-3e23-4a7e-8396-7619c704d357">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"</Message>
+          <StackTrace>   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201&#xD;
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499&#xD;
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815&#xD;
+   at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs:line 44&#xD;
+   at WebShopTests.BlackBox.ExploratoryNavigationTests.BackButton_Behavior_After_AddToCart() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\ExploratoryNavigationTests.cs:line 13&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2292e690-05d4-4f51-8273-b37088c4b142" testId="05801cdc-fd8f-0bcb-d4a7-d2c43bbd51aa" testName="WebShopTests.BlackBox.TypicalEcommerceFlowTests.AddMultipleItems_Then_Checkout_Flow_Displays_ConfirmationOrSummary" computerName="PC-HA-MML-1" duration="00:00:02.3568367" startTime="2026-01-23T12:52:52.7570101+01:00" endTime="2026-01-23T12:52:52.7570106+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2292e690-05d4-4f51-8273-b37088c4b142">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"</Message>
+          <StackTrace>   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201&#xD;
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499&#xD;
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815&#xD;
+   at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs:line 44&#xD;
+   at WebShopTests.BlackBox.TypicalEcommerceFlowTests.AddMultipleItems_Then_Checkout_Flow_Displays_ConfirmationOrSummary() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\TypicalEcommerceFlowTests.cs:line 63&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3c0836fa-4146-469a-a68d-abc9fb6ae3b1" testId="daaa1c27-8138-00b7-a7d3-3507fe4fc82c" testName="WebShopTests.BlackBox.FormValidationTests.Registration_MissingRequiredFields_ShowsValidation" computerName="PC-HA-MML-1" duration="00:00:02.3459288" startTime="2026-01-23T12:52:49.3371681+01:00" endTime="2026-01-23T12:52:49.3371681+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3c0836fa-4146-469a-a68d-abc9fb6ae3b1">
+      <Output>
+        <ErrorInfo>
+          <Message>Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"</Message>
+          <StackTrace>   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201&#xD;
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499&#xD;
+   at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options) in /_/src/Playwright/Core/Frame.cs:line 815&#xD;
+   at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs:line 44&#xD;
+   at WebShopTests.BlackBox.FormValidationTests.Registration_MissingRequiredFields_ShowsValidation() in C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\FormValidationTests.cs:line 60&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="WebShopTests.BlackBox.ExploratoryNavigationTests.BackButton_Behavior_After_AddToCart" storage="c:\users\mmosel\webshop_blackbox_tests\webshoptests.blackbox\bin\debug\net9.0\webshoptests.blackbox.dll" id="f918d44f-836f-73aa-50cb-9109af893e3f">
+      <Execution id="b1b2b6c3-3e23-4a7e-8396-7619c704d357" />
+      <TestMethod codeBase="C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\WebShopTests.BlackBox.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="WebShopTests.BlackBox.ExploratoryNavigationTests" name="BackButton_Behavior_After_AddToCart" />
+    </UnitTest>
+    <UnitTest name="WebShopTests.BlackBox.TypicalEcommerceFlowTests.Search_AddToCart_And_ViewCart_Success" storage="c:\users\mmosel\webshop_blackbox_tests\webshoptests.blackbox\bin\debug\net9.0\webshoptests.blackbox.dll" id="d7dd293e-be57-83df-b42b-ac16681bdbb4">
+      <Execution id="af1c65d9-edd6-4506-b439-05ea73f423ad" />
+      <TestMethod codeBase="C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\WebShopTests.BlackBox.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="WebShopTests.BlackBox.TypicalEcommerceFlowTests" name="Search_AddToCart_And_ViewCart_Success" />
+    </UnitTest>
+    <UnitTest name="WebShopTests.BlackBox.TypicalEcommerceFlowTests.AddMultipleItems_Then_Checkout_Flow_Displays_ConfirmationOrSummary" storage="c:\users\mmosel\webshop_blackbox_tests\webshoptests.blackbox\bin\debug\net9.0\webshoptests.blackbox.dll" id="05801cdc-fd8f-0bcb-d4a7-d2c43bbd51aa">
+      <Execution id="2292e690-05d4-4f51-8273-b37088c4b142" />
+      <TestMethod codeBase="C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\WebShopTests.BlackBox.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="WebShopTests.BlackBox.TypicalEcommerceFlowTests" name="AddMultipleItems_Then_Checkout_Flow_Displays_ConfirmationOrSummary" />
+    </UnitTest>
+    <UnitTest name="WebShopTests.BlackBox.FormValidationTests.Registration_MissingRequiredFields_ShowsValidation" storage="c:\users\mmosel\webshop_blackbox_tests\webshoptests.blackbox\bin\debug\net9.0\webshoptests.blackbox.dll" id="daaa1c27-8138-00b7-a7d3-3507fe4fc82c">
+      <Execution id="3c0836fa-4146-469a-a68d-abc9fb6ae3b1" />
+      <TestMethod codeBase="C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\WebShopTests.BlackBox.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="WebShopTests.BlackBox.FormValidationTests" name="Registration_MissingRequiredFields_ShowsValidation" />
+    </UnitTest>
+    <UnitTest name="WebShopTests.BlackBox.ExploratoryNavigationTests.Refresh_During_Transaction_DoesNotCrash_App" storage="c:\users\mmosel\webshop_blackbox_tests\webshoptests.blackbox\bin\debug\net9.0\webshoptests.blackbox.dll" id="5caad7e7-a4e3-e2ac-0a12-edf24f1a8f08">
+      <Execution id="899ade22-bafa-45c6-96e8-586713738fc0" />
+      <TestMethod codeBase="C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\WebShopTests.BlackBox.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="WebShopTests.BlackBox.ExploratoryNavigationTests" name="Refresh_During_Transaction_DoesNotCrash_App" />
+    </UnitTest>
+    <UnitTest name="WebShopTests.BlackBox.FormValidationTests.Login_InvalidEmail_ShowsError" storage="c:\users\mmosel\webshop_blackbox_tests\webshoptests.blackbox\bin\debug\net9.0\webshoptests.blackbox.dll" id="6aeb10dd-0241-d0ef-77bf-c7f16bc1f782">
+      <Execution id="a439df7c-208b-4de3-8f16-915323cf5fe0" />
+      <TestMethod codeBase="C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\bin\Debug\net9.0\WebShopTests.BlackBox.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="WebShopTests.BlackBox.FormValidationTests" name="Login_InvalidEmail_ShowsError" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="d7dd293e-be57-83df-b42b-ac16681bdbb4" executionId="af1c65d9-edd6-4506-b439-05ea73f423ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5caad7e7-a4e3-e2ac-0a12-edf24f1a8f08" executionId="899ade22-bafa-45c6-96e8-586713738fc0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6aeb10dd-0241-d0ef-77bf-c7f16bc1f782" executionId="a439df7c-208b-4de3-8f16-915323cf5fe0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f918d44f-836f-73aa-50cb-9109af893e3f" executionId="b1b2b6c3-3e23-4a7e-8396-7619c704d357" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="05801cdc-fd8f-0bcb-d4a7-d2c43bbd51aa" executionId="2292e690-05d4-4f51-8273-b37088c4b142" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="daaa1c27-8138-00b7-a7d3-3507fe4fc82c" executionId="3c0836fa-4146-469a-a68d-abc9fb6ae3b1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Ergebnisse nicht in einer Liste" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Alle geladenen Ergebnisse" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="6" executed="6" passed="0" failed="6" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.9)&#xD;
+[xUnit.net 00:00:00.05]   Discovering: WebShopTests.BlackBox&#xD;
+[xUnit.net 00:00:00.09]   Discovered:  WebShopTests.BlackBox&#xD;
+[xUnit.net 00:00:00.09]   Starting:    WebShopTests.BlackBox&#xD;
+[xUnit.net 00:00:04.07]       Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"&#xD;
+[xUnit.net 00:00:04.07]       Stack Trace:&#xD;
+[xUnit.net 00:00:04.07]         /_/src/Playwright/Transport/Connection.cs(201,0): at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls)&#xD;
+[xUnit.net 00:00:04.07]         /_/src/Playwright/Transport/Connection.cs(499,0): at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title)&#xD;
+[xUnit.net 00:00:04.07]         /_/src/Playwright/Core/Frame.cs(815,0): at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options)&#xD;
+[xUnit.net 00:00:04.07]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs(44,0): at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync()&#xD;
+[xUnit.net 00:00:04.07]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\ExploratoryNavigationTests.cs(13,0): at WebShopTests.BlackBox.ExploratoryNavigationTests.BackButton_Behavior_After_AddToCart()&#xD;
+[xUnit.net 00:00:04.07]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:04.09]       Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"&#xD;
+[xUnit.net 00:00:04.09]       Stack Trace:&#xD;
+[xUnit.net 00:00:04.09]         /_/src/Playwright/Transport/Connection.cs(201,0): at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls)&#xD;
+[xUnit.net 00:00:04.09]         /_/src/Playwright/Transport/Connection.cs(499,0): at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title)&#xD;
+[xUnit.net 00:00:04.09]         /_/src/Playwright/Core/Frame.cs(815,0): at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options)&#xD;
+[xUnit.net 00:00:04.09]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs(44,0): at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync()&#xD;
+[xUnit.net 00:00:04.09]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\TypicalEcommerceFlowTests.cs(15,0): at WebShopTests.BlackBox.TypicalEcommerceFlowTests.Search_AddToCart_And_ViewCart_Success()&#xD;
+[xUnit.net 00:00:04.09]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:04.09]       Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"&#xD;
+[xUnit.net 00:00:04.09]       Stack Trace:&#xD;
+[xUnit.net 00:00:04.09]         /_/src/Playwright/Transport/Connection.cs(201,0): at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls)&#xD;
+[xUnit.net 00:00:04.09]         /_/src/Playwright/Transport/Connection.cs(499,0): at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title)&#xD;
+[xUnit.net 00:00:04.09]         /_/src/Playwright/Core/Frame.cs(815,0): at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options)&#xD;
+[xUnit.net 00:00:04.09]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs(44,0): at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync()&#xD;
+[xUnit.net 00:00:04.09]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\FormValidationTests.cs(60,0): at WebShopTests.BlackBox.FormValidationTests.Registration_MissingRequiredFields_ShowsValidation()&#xD;
+[xUnit.net 00:00:04.09]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:07.41]       Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"&#xD;
+[xUnit.net 00:00:07.41]       Stack Trace:&#xD;
+[xUnit.net 00:00:07.41]         /_/src/Playwright/Transport/Connection.cs(201,0): at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls)&#xD;
+[xUnit.net 00:00:07.41]         /_/src/Playwright/Transport/Connection.cs(499,0): at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title)&#xD;
+[xUnit.net 00:00:07.41]         /_/src/Playwright/Core/Frame.cs(815,0): at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options)&#xD;
+[xUnit.net 00:00:07.41]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs(44,0): at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync()&#xD;
+[xUnit.net 00:00:07.41]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\FormValidationTests.cs(13,0): at WebShopTests.BlackBox.FormValidationTests.Login_InvalidEmail_ShowsError()&#xD;
+[xUnit.net 00:00:07.41]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:07.42]       Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"&#xD;
+[xUnit.net 00:00:07.42]       Stack Trace:&#xD;
+[xUnit.net 00:00:07.42]         /_/src/Playwright/Transport/Connection.cs(201,0): at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls)&#xD;
+[xUnit.net 00:00:07.42]         /_/src/Playwright/Transport/Connection.cs(499,0): at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title)&#xD;
+[xUnit.net 00:00:07.42]         /_/src/Playwright/Core/Frame.cs(815,0): at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options)&#xD;
+[xUnit.net 00:00:07.42]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs(44,0): at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync()&#xD;
+[xUnit.net 00:00:07.42]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\ExploratoryNavigationTests.cs(57,0): at WebShopTests.BlackBox.ExploratoryNavigationTests.Refresh_During_Transaction_DoesNotCrash_App()&#xD;
+[xUnit.net 00:00:07.42]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:07.51]       Microsoft.Playwright.PlaywrightException : net::ERR_CONNECTION_REFUSED at http://localhost:5253/webshop.html
+Call log:
+  - navigating to "http://localhost:5253/webshop.html", waiting until "load"&#xD;
+[xUnit.net 00:00:07.51]       Stack Trace:&#xD;
+[xUnit.net 00:00:07.51]         /_/src/Playwright/Transport/Connection.cs(201,0): at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls)&#xD;
+[xUnit.net 00:00:07.51]         /_/src/Playwright/Transport/Connection.cs(499,0): at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title)&#xD;
+[xUnit.net 00:00:07.51]         /_/src/Playwright/Core/Frame.cs(815,0): at Microsoft.Playwright.Core.Frame.GotoAsync(String url, FrameGotoOptions options)&#xD;
+[xUnit.net 00:00:07.51]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\Gpt5BaseTest.cs(44,0): at WebShopTests.BlackBox.Gpt5BaseTest.NavigateToHomeAsync()&#xD;
+[xUnit.net 00:00:07.51]         C:\Users\MMosel\Webshop_Blackbox_Tests\WebShopTests.BlackBox\GPT_5_PromptA\TypicalEcommerceFlowTests.cs(63,0): at WebShopTests.BlackBox.TypicalEcommerceFlowTests.AddMultipleItems_Then_Checkout_Flow_Displays_ConfirmationOrSummary()&#xD;
+[xUnit.net 00:00:07.51]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:07.51]   Finished:    WebShopTests.BlackBox&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="PC-HA-MML-1" outcome="Error" timestamp="2026-01-23T12:52:49.3162557+01:00">
+        <Text>[xUnit.net 00:00:04.07]     WebShopTests.BlackBox.ExploratoryNavigationTests.BackButton_Behavior_After_AddToCart [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="PC-HA-MML-1" outcome="Error" timestamp="2026-01-23T12:52:49.3687815+01:00">
+        <Text>[xUnit.net 00:00:04.09]     WebShopTests.BlackBox.TypicalEcommerceFlowTests.Search_AddToCart_And_ViewCart_Success [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="PC-HA-MML-1" outcome="Error" timestamp="2026-01-23T12:52:49.3691019+01:00">
+        <Text>[xUnit.net 00:00:04.09]     WebShopTests.BlackBox.FormValidationTests.Registration_MissingRequiredFields_ShowsValidation [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="PC-HA-MML-1" outcome="Error" timestamp="2026-01-23T12:52:52.6597650+01:00">
+        <Text>[xUnit.net 00:00:07.41]     WebShopTests.BlackBox.FormValidationTests.Login_InvalidEmail_ShowsError [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="PC-HA-MML-1" outcome="Error" timestamp="2026-01-23T12:52:52.6716393+01:00">
+        <Text>[xUnit.net 00:00:07.42]     WebShopTests.BlackBox.ExploratoryNavigationTests.Refresh_During_Transaction_DoesNotCrash_App [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="PC-HA-MML-1" outcome="Error" timestamp="2026-01-23T12:52:52.7568916+01:00">
+        <Text>[xUnit.net 00:00:07.51]     WebShopTests.BlackBox.TypicalEcommerceFlowTests.AddMultipleItems_Then_Checkout_Flow_Displays_ConfirmationOrSummary [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

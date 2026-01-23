@@ -13,12 +13,13 @@ namespace WebShopTests.BlackBox
             await NavigateToHomeAsync();
 
             // Add first visible product to cart
-            var addToCart = TrySelect(
-                p => p.Locator("button:has-text('In den Warenkorb')").First,
-                p => p.GetByRole(AriaRole.Button, new() { Name = "In den Warenkorb" }).First,
-                p => p.Locator("text=In den Warenkorb").First
+            var addToCart = await SelectAsync(
+                p => p.Locator("button:has-text('In den Warenkorb')"),
+                p => p.GetByRole(AriaRole.Button, new() { Name = "In den Warenkorb" }),
+                p => p.Locator("text=In den Warenkorb")
             );
-            await addToCart.ClickAsync();
+            try { await addToCart.HoverAsync(new() { Force = true }); } catch { }
+            await ClickSmartAsync(addToCart);
             await _page.WaitForTimeoutAsync(300);
             await CaptureScreenshotAsync("cart_added_before_back");
 
@@ -39,12 +40,15 @@ namespace WebShopTests.BlackBox
             await CaptureScreenshotAsync("after_back_navigation");
 
             // Open cart to verify state remains consistent
-            var cartBtn = TrySelect(
+            var cartBtn = await SelectAsync(
                 p => p.GetByRole(AriaRole.Button, new() { Name = "Warenkorb" }),
+                p => p.GetByText("Warenkorb"),
                 p => p.Locator("button:has-text('Warenkorb')"),
-                p => p.Locator("text=Warenkorb")
+                p => p.Locator("text=Warenkorb"),
+                p => p.Locator(".cart-btn, #cart, #cart-button"),
+                p => p.Locator("[aria-label*='Warenkorb' i], [title*='Warenkorb' i], img[alt*='Warenkorb' i]")
             );
-            await cartBtn.ClickAsync();
+            await ClickSmartAsync(cartBtn);
 
             var cartItems = _page.Locator(".cart-item");
             Assert.True(await cartItems.CountAsync() >= 1, "Cart should retain at least one item after back navigation.");
