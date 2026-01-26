@@ -358,7 +358,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
 
             // Perform same search twice and compare results
             await SearchProducts("iPhone");
-            await Page.WaitForTimeoutAsync(1000);
+            await Page!.WaitForTimeoutAsync(1000);
             var firstSearchCount = await CountVisibleProducts();
 
             await SearchProducts(""); // Clear

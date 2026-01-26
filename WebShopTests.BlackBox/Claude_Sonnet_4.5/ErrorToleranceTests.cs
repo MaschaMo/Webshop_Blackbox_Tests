@@ -97,7 +97,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
             foreach (var input in specialInputs)
             {
                 await SearchProducts(input);
-                await Page.WaitForTimeoutAsync(500);
+                await Page!.WaitForTimeoutAsync(500);
 
                 Assert.NotNull(Page);
                 var searchBoxVisible = await Page.GetByPlaceholder("🔍 Produkte suchen...").IsVisibleAsync();
@@ -144,7 +144,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
             for (int i = 0; i < additionCount; i++)
             {
                 await AddProductToCart("Apfel");
-                await Page.WaitForTimeoutAsync(200); // Small delay but still rapid
+                await Page!.WaitForTimeoutAsync(200); // Small delay but still rapid
             }
 
             await TakeScreenshot("ErrorTolerance_07_RapidAdd_Complete");
@@ -190,7 +190,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
 
             // Act
             await SearchProducts(longString);
-            await Page.WaitForTimeoutAsync(1000);
+            await Page!.WaitForTimeoutAsync(1000);
             await TakeScreenshot("ErrorTolerance_09_LongSearch_Entered");
 
             // Assert
@@ -288,7 +288,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
 
             // Act - Search to filter
             await SearchProducts("iPhone");
-            await Page.WaitForTimeoutAsync(1000);
+            await Page!.WaitForTimeoutAsync(1000);
             var filteredCount = await CountVisibleProducts();
             Assert.True(filteredCount < totalProducts, "Search should filter products");
             await TakeScreenshot("ErrorTolerance_14_ClearSearch_Filtered");

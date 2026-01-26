@@ -84,7 +84,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
 
             // Act
             await SearchProducts("Sony");
-            await Page.WaitForTimeoutAsync(1000);
+            await Page!.WaitForTimeoutAsync(1000);
             await TakeScreenshot("Satisfaction_04_FilteredProducts");
 
             // Assert
@@ -217,7 +217,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
             {
                 // Step 1: Search
                 await SearchProducts("Laptop");
-                await Page.WaitForTimeoutAsync(1000);
+                await Page!.WaitForTimeoutAsync(1000);
                 await TakeScreenshot("Satisfaction_08_Journey_Search");
 
                 // Step 2: Add to cart

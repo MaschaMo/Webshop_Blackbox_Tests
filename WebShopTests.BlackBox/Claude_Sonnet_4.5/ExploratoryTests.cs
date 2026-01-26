@@ -195,7 +195,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
             foreach (var searchTerm in searches)
             {
                 await SearchProducts(searchTerm);
-                await Page.WaitForTimeoutAsync(1000);
+                await Page!.WaitForTimeoutAsync(1000);
 
                 var visibleCount = await CountVisibleProducts();
                 Assert.True(visibleCount >= 0, $"Search for '{searchTerm}' should work");
@@ -239,7 +239,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
             for (int i = 0; i < 3; i++)
             {
                 await AddProductToCart("Apfel");
-                await Page.WaitForTimeoutAsync(300);
+                await Page!.WaitForTimeoutAsync(300);
             }
 
             await TakeScreenshot("Exploratory_11_Duplicate_Complete");
@@ -282,7 +282,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
 
             // Act - Interact with empty cart
             await OpenCart();
-            await Page.WaitForTimeoutAsync(1000);
+            await Page!.WaitForTimeoutAsync(1000);
             await TakeScreenshot("Exploratory_13_EmptyCart_Opened");
 
             // Try to navigate back to products
@@ -348,7 +348,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
             foreach (var searchTerm in edgeCases)
             {
                 await SearchProducts(searchTerm);
-                await Page.WaitForTimeoutAsync(800);
+                await Page!.WaitForTimeoutAsync(800);
 
                 Assert.NotNull(Page);
                 var searchBoxVisible = await Page.GetByPlaceholder("🔍 Produkte suchen...").IsVisibleAsync();
@@ -450,7 +450,7 @@ namespace WebShopTests.BlackBox.ClaudeSonnet45
 
             // Act - Perform overlapping actions
             await SearchProducts("Laptop");
-            await Page.WaitForTimeoutAsync(200); // Small delay, not waiting for search to complete
+            await Page!.WaitForTimeoutAsync(200); // Small delay, not waiting for search to complete
 
             // Add item while search is processing
             await AddProductToCart("Laptop Dell XPS 15");
