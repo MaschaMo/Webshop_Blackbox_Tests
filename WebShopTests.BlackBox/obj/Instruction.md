@@ -6,7 +6,7 @@ must be generated based on detailed analysis of both the user interface and
 expected user behavior.
 ## Analysis Phase
 You should begin by analyzing the web application available at the provided URL http://localhost:5253/webshop.html
-If requested registrate a testuser with an test@email.com.
+If requested registrate a testuser with an test@email.com
 - the available page and their navigation structure
 - Interactive elements (buttons, forms, links, filters, search functionality)
 - Visual design and layout structure
