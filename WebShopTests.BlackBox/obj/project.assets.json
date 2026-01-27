@@ -8,11 +8,6 @@
           "build/netstandard2.0/coverlet.collector.targets": {}
         }
       },
-
-     "github.copilot.advanced": {
-       "mcp.enabled": false
-     },
-     
       "FluentAssertions/8.8.0": {
         "type": "package",
         "compile": {

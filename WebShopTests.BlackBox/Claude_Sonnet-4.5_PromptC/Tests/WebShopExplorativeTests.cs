@@ -112,7 +112,6 @@ public class WebShopExplorativeTests : PageTest
 
         // Try to find a form or navigate to checkout/contact page
         var navigationLinks = await _webShopPage.GetAllNavigationLinksAsync();
-        bool formFound = false;
 
         foreach (var link in navigationLinks.Take(5))
         {
@@ -126,7 +125,6 @@ public class WebShopExplorativeTests : PageTest
                 {
                     await link.ClickAsync();
                     await Task.Delay(1000);
-                    formFound = true;
                     break;
                 }
             }
@@ -225,7 +223,7 @@ public class WebShopExplorativeTests : PageTest
     public async Task Responsive_Design_Different_Viewports(int width, int height, string deviceName)
     {
         // Arrange
-        await Context.SetViewportSizeAsync(width, height);
+        await Page.SetViewportSizeAsync(width, height);
         _webShopPage = new WebShopPage(Page, BaseUrl);
         await _webShopPage.NavigateToHomePageAsync();
 
