@@ -6,6 +6,9 @@ namespace WebShopTests.BlackBox
     /// </summary>
     public static class TestCategories
     {
+        // Gemini Modelle
+        public const string Gemini_2_5 = "Gemini-2.5";
+        
         // Claude Modelle
         public const string ClaudeHaiku45 = "Claude_Haiku-4.5";
         public const string ClaudeSonnet4 = "Claude_Sonnet-4";

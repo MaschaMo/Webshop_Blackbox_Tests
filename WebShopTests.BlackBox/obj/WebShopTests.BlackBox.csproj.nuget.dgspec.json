@@ -52,25 +52,21 @@
               "target": "Package",
               "version": "[17.12.0, )"
             },
-            "Microsoft.Playwright": {
+            "Microsoft.Playwright.NUnit": {
               "target": "Package",
               "version": "[1.57.0, )"
             },
-            "Microsoft.Playwright.Xunit": {
+            "NUnit": {
               "target": "Package",
-              "version": "[1.57.0, )"
+              "version": "[3.13.3, )"
+            },
+            "NUnit3TestAdapter": {
+              "target": "Package",
+              "version": "[4.5.0, )"
             },
             "coverlet.collector": {
               "target": "Package",
               "version": "[6.0.2, )"
-            },
-            "xunit": {
-              "target": "Package",
-              "version": "[2.9.2, )"
-            },
-            "xunit.runner.visualstudio": {
-              "target": "Package",
-              "version": "[2.8.2, )"
             }
           },
           "imports": [
