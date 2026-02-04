@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebShopTests.BlackBox")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9218a28f9fd58f57c59b65cc7ffe4693e7e5a00b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3ab75d99d35c0d5e30c66e7e77d468af56b435c")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebShopTests.BlackBox")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebShopTests.BlackBox")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
